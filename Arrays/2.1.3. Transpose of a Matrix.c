@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+int main() {
+ int n;
+    int matrix[100][100], transpose[100][100];
+
+    // Read size of the square matrix
+    scanf("%d", &n);
+
+    // Read matrix elements
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+
+    // Compute transpose
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            transpose[j][i] = matrix[i][j];
+        }
+    }
+
+    // Print transpose
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j < n; j++) {
+            printf("%d ", transpose[i][j]);
+        }
+        printf("\n");
+    }
+ 
+    /* Enter your code here.
+    Read input from STDIN.
+    Print output to STDOUT */
+   
+	return 0;
+}
